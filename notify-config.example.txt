@@ -1,0 +1,4 @@
+# Copy this file to notify-config.txt and replace with your private ntfy.sh topics.
+# Keep ALERT_TOPIC and CMD_TOPIC strictly separate and private.
+ALERT_TOPIC=replace-with-private-alert-topic
+CMD_TOPIC=replace-with-private-command-topic

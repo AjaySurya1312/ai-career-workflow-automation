@@ -1,0 +1,17 @@
+# Secrets & local runtime state
+notify-config.txt
+listener.log
+phone-commands.md
+
+# Personal knowledge base & resume outputs
+master-profile.md
+daily-logs.md
+applications.md
+job-criteria.md
+*.pdf
+tailored-resumes/
+
+# Obsidian & OS files
+.obsidian/
+.DS_Store
+Thumbs.db
